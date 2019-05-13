@@ -1,11 +1,13 @@
 ## Instructions for users: 
 Use this if you don’t want to do any development but to test the code or plug your analyzer on top of it: 
 
-`cmsrel CMSSW_10_6_0_pre4`
-`cd CMSSW_10_6_0_pre4/src`
-`cmsenv`
-`git cms-init`
-`git cms-merge-topic  dtp2-tpg-am:am_106X_gitlabmaster`
+```sh
+cmsrel CMSSW_10_6_0_pre4
+cd CMSSW_10_6_0_pre4/src
+cmsenv
+git cms-init
+git cms-merge-topic  dtp2-tpg-am:am_106X_gitlabmaster
+```sh
 
 ## Instructions for developers: 
 An organization has been created in github to allow for parallel developments by different people, we should try to follow this protocol: 
@@ -28,10 +30,12 @@ git cms-addpkg Phase2L1Trigger/CalibratedDigis
 ```
 
 
-`# now for your own developments:`
-`git checkout -b your-branch-name`
-`git add files-that-changed`
-`git commit -m ‘write something there’ `
-`git push dtp2-tpg-am your-branch-name`
+# now for your own developments:
 
+```sh
+git checkout -b your-branch-name
+git add files-that-changed
+git commit -m ‘write something there’
+git push dtp2-tpg-am your-branch-name
+```
 
