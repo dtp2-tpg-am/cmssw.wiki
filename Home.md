@@ -7,7 +7,7 @@ cd CMSSW_10_6_0_pre4/src
 cmsenv
 git cms-init
 git cms-merge-topic  dtp2-tpg-am:am_106X_gitlabmaster
-```sh
+```
 
 ## Instructions for developers: 
 An organization has been created in github to allow for parallel developments by different people, we should try to follow this protocol: 
