@@ -12,17 +12,20 @@ An organization has been created in github to allow for parallel developments by
 * Do not push commit directly into the development branch (AM_106X_dev).
 * To develop the code / add a new feature, you can use a fork of the repository and then create a PR or you could create a different branch, push it to the organization and then create a PR to the development branch. 
 
-``cmsrel CMSSW_10_6_0_pre4``
-``cd CMSSW_10_6_0_pre4/src``
-``cmsenv``
-``git cms-init``
-``git remote add dtp2-tpg-am git@github.com:dtp2-tpg-am/cmssw.git``
-``git fetch dtp2-tpg-am``
-``git checkout AM_106X_dev``
-``git cms-addpkg L1Trigger/DTPhase2Trigger``
-``git cms-addpkg DataFormats/L1DTTrackFinder``
-``git cms-addpkg DataFormats/L1DTTrackFinder``
-``git cms-addpkg Phase2L1Trigger/CalibratedDigis``
+
+```sh
+cmsrel CMSSW_10_6_0_pre4
+cd CMSSW_10_6_0_pre4/src
+cmsenv
+git cms-init
+git remote add dtp2-tpg-am git@github.com:dtp2-tpg-am/cmssw.git
+git fetch dtp2-tpg-am
+git checkout AM_106X_dev
+git cms-addpkg L1Trigger/DTPhase2Trigger
+git cms-addpkg DataFormats/L1DTTrackFinder
+git cms-addpkg DataFormats/L1DTTrackFinder
+git cms-addpkg Phase2L1Trigger/CalibratedDigis
+```
 
 
 `# now for your own developments:`
