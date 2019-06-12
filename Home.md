@@ -6,7 +6,7 @@ cmsrel CMSSW_10_6_0_pre4
 cd CMSSW_10_6_0_pre4/src
 cmsenv
 git cms-init
-git cms-merge-topic  dtp2-tpg-am:am_106X_gitlabmaster
+git cms-merge-topic  dtp2-tpg-am:AM_106X_dev
 ```
 
 ## Instructions for developers: 
