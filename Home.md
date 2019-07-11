@@ -34,7 +34,7 @@ git cms-addpkg Phase2L1Trigger/CalibratedDigis
 ```sh
 git checkout -b your-branch-name
 git add files-that-changed
-git commit -m ‘write something there’
+git commit -m "write something there"
 git push dtp2-tpg-am your-branch-name
 ```
 
