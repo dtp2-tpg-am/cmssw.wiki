@@ -25,7 +25,6 @@ git fetch dtp2-tpg-am
 git checkout AM_106X_dev
 git cms-addpkg L1Trigger/DTPhase2Trigger
 git cms-addpkg DataFormats/L1DTTrackFinder
-git cms-addpkg DataFormats/L1DTTrackFinder
 git cms-addpkg Phase2L1Trigger/CalibratedDigis
 ```
 
