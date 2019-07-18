@@ -6,7 +6,8 @@ cmsrel CMSSW_10_6_1_patch2
 cd CMSSW_10_6_1_patch2/src
 cmsenv
 git cms-init
-git cms-merge-topic  dtp2-tpg-am:AM_106X_dev
+git remote add dtp2-tpg-am git@github.com:dtp2-tpg-am/cmssw.git
+git cms-merge-topic -u  dtp2-tpg-am:v1.1_AM_106X
 ```
 
 ## Instructions for developers: 
