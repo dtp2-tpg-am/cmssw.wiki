@@ -2,8 +2,8 @@
 Use this if you don’t want to do any development but to test the code or plug your analyzer on top of it: 
 
 ```sh
-cmsrel CMSSW_10_6_0_pre4
-cd CMSSW_10_6_0_pre4/src
+cmsrel CMSSW_10_6_1_patch2
+cd CMSSW_10_6_1_patch2/src
 cmsenv
 git cms-init
 git cms-merge-topic  dtp2-tpg-am:AM_106X_dev
@@ -16,8 +16,8 @@ An organization has been created in github to allow for parallel developments by
 
 
 ```sh
-cmsrel CMSSW_10_6_0_pre4
-cd CMSSW_10_6_0_pre4/src
+cmsrel CMSSW_10_6_1_patch2
+cd CMSSW_10_6_1_patch2/src
 cmsenv
 git cms-init
 git remote add dtp2-tpg-am git@github.com:dtp2-tpg-am/cmssw.git
